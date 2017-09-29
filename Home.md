@@ -14,5 +14,5 @@ git pull --all
 git push --follow-tags --all ssh://git@github.com:Project-ARTist/art.git
 ```
 
-## (local manifest)
+## <local manifest>
 
