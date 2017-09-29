@@ -13,3 +13,6 @@ git pull --all
 # Pushes all branches / updates / tags to the remote url, which contains an outdated copy of the mirror
 git push --follow-tags --all ssh://git@github.com:Project-ARTist/art.git
 ```
+
+## (local manifest)
+
